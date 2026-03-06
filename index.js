@@ -1,0 +1,9 @@
+{
+  "name": "bot-figu",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "whatsapp-web.js": "latest",
+    "qrcode-terminal": "latest"
+  }
+}
